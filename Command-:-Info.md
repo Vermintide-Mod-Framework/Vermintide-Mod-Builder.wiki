@@ -1,0 +1,1 @@
+'vmb info      [<mod_name1> <mod_name2>...] [--show-cfg]\n\n' +
