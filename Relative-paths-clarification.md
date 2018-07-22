@@ -1,4 +1,4 @@
-Some paths are treated differently when set to relative:  
+Some paths are treated differently when aren't set to absolute:  
 
 | Path  | Relative to |
 | ------------- | ------------- |
