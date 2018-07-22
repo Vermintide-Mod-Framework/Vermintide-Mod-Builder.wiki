@@ -5,7 +5,7 @@ Automatically build all or specified mods from current directory on changes.
                                            [--no-workshop] [--source]
 ### Description  
 
-Build one or more mods every time a change is detected in one the files. 
+Build one or more mods every time a change is detected in one of the files. 
 
 ### Parameters
 
