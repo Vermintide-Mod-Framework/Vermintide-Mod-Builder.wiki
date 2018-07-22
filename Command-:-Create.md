@@ -12,6 +12,8 @@ By default, the template is for VMF-dependent mods. To create a VMF-independent 
 
 ### Parameters
 
+#### Upload params
+
 `--description <description>` or `-d <description>` - workshop and in-game description of the mod.  
 `--title <title>` or `-t <title>` - readable title of the mod.  
 `--language <language>` or `-l <language>` - language of the mod.  
@@ -23,4 +25,7 @@ By default, the template is for VMF-dependent mods. To create a VMF-independent 
 
 `--content <content_folder>` or `-c <content_folder>` - path to the content folder. Can be relative or absolute. When not absolute, it is relative to the mod's folder.  
 `--tags "<tag1>; <tag2>;..."` - workshop tags of your mod.  
+
+#### Template params
+
 `--template <template_folder>` - which template folder to use. See [Mod Templates](./mod-templates).
