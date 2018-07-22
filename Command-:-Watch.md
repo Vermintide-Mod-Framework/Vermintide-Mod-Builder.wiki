@@ -1,0 +1,2 @@
+            'vmb watch     [<mod_name1> <mod_name2>...] [--ignore-errors] [--verbose] [--clean] [--id <item_id>]\n' +
+            '                                           [--no-workshop] [--source]\n\n' +
