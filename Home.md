@@ -1,3 +1,5 @@
+A Windows CLI program created to ease the ever-growing pain of creating, building and uploading mods for Vermintide. Works for both Vermintide 1 and 2.  
+
     vmb <command> [command-specific params] [-f <mods_folder>] [-g {1|2}] 
                                             [--cfg <path_to_item_cfg>]
                                             [--rc <config_folder>] [--reset] 
