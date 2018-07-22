@@ -1,0 +1,1 @@
+'vmb open      {<mod_name> | --id <item_id>}\n\n' +
