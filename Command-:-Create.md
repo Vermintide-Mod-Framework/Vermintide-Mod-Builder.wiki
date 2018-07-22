@@ -1,4 +1,5 @@
-Create a mod from template
+Create a mod from template.
+
     vmb create <mod_name> [-d <description>] [-t <title>] [-l <language>] 
                           [-v {private|public|friends}] [-c <content_folder>] 
                           [--tags "<tag1>; <tag2>;..."]
