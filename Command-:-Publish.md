@@ -12,6 +12,8 @@ If .cfg file is present it shouldn't have `published_id` in it.
 
 ### Parameters
 
+#### Upload params
+
 `--description <description>` or `-d <description>` - workshop and in-game description of the mod.  
 `--title <title>` or `-t <title>` - readable title of the mod.  
 `--language <language>` or `-l <language>` - language of the mod.  
@@ -23,6 +25,9 @@ If .cfg file is present it shouldn't have `published_id` in it.
 
 `--content <content_folder>` or `-c <content_folder>` - path to the content folder. Can be relative or absolute. When not absolute, it is relative to the mod's folder.  
 `--tags "<tag1>; <tag2>;..."` - workshop tags of your mod.  
+
+#### Build params
+
 `--verbose` - prints Stingray executable console output.  
 `--ignore-errors` or `--ignore-build-errors` or `-e` - ignores Stingray executable errors and tries to copy the built bundle anyway.
 You can also enable this parameter by default by setting `ignore_build_errors` in .vmbrc to `true`.  
