@@ -8,4 +8,4 @@ The program reads configuration file .vmbrc every time it starts. Some of these 
 * **`"use_fallback": false`** - set to `true` to use fallback paths instead of looking them up in the registry. Can speed up building/uploading.  
 * `"ignored_dirs": [ ".git", ".temp" ]` - folders in `<mods_dir>` that will be ignored when building/watching all mods.  
 * `"ignore_build_errors": false` - set to `true` to ignore Stingray executable errors during the build process.  
-* 	`"template_dir": ".template-vmf", "template_preview_image": "item_preview.jpg", "template_core_files": [ "core/**" ]` - see [Mod Templates](#mod-templates).  
+* 	`"template_dir": ".template-vmf", "template_preview_image": "item_preview.jpg", "template_core_files": [ "core/**" ]` - see [Mod Templates](./mod-templates).  
