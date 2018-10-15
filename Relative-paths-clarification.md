@@ -2,9 +2,9 @@ Some paths are treated differently when aren't set to absolute:
 
 | Path  | Relative to |
 | ------------- | ------------- |
-| `mods_dir` and `temp_dir`  | Current working directory.  |
-| `template_dir`  | Directory with vmb.exe.  |
-| `.vmbrc` folder  | Current working directory but defaults to the directory with vmb.exe when not overwritten by the `--rc` parameter. |
+| `mods_dir`, `-f` and `temp_dir`  | Current working directory.  |
+| `.vmbrc` folder  | `--rc` param is checked first and if set, the config file is found or created there.<br>Otherwise, multiple paths are checked in the following order:  <br> `-f` param -> current working directory -> `%userprofile%` directory -> executable directory.<br>If not found anywhere, a default config will be created in the executable directory. |
+| `template_dir` and `--template`  | Multiple paths are checked in the following order:<br>`-f` param -> current working directory -> `mods_dir` config param -> `%userprofile%` directory -> executable directory. |
 | Path to .cfg file (`--cfg`) | Each mod's directory.  |
 | Paths in .cfg files | Each mod's directory for vmb, but for uploader it is relative to the directory with the .cfg file. |
 
