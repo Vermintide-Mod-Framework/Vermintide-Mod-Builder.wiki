@@ -6,15 +6,16 @@ A Windows CLI program created to ease the ever-growing pain of creating, buildin
                                             [--use-fallback] [--cwd] [--debug]
 
 ### Commands
-
-[build](./command-:-build) - build all or specified mods from current directory.  
-[config](./command-:-config) - view and change configuration in .vmbrc.  
-[create](./command-:-create) - create a mod from template.  
-[info](./command-:-info) - show information about all or some mods in current folder.  
-[open](./command-:-open) - open the workshop page of a mod.   
-[publish](./command-:-publish) - publish an existing mod to Steam Workshop.  
-[upload](./command-:-upload) - upload a new version of a mod to Steam Workshop.  
-[watch](./command-:-watch) - automatically build all or specified mods from current directory on changes. 
+| Command                       |Description|
+|-------------------------------|-|
+|[build](./command-:-build)     |build all or specified mods from current directory.  |
+|[config](./command-:-config)   |view and change configuration in .vmbrc.  |
+|[create](./command-:-create)   |create a mod from template.  |
+|[info](./command-:-info)       |show information about all or some mods in current folder.  |
+|[open](./command-:-open)       |open the workshop page of a mod.   |
+|[publish](./command-:-publish) |publish an existing mod to Steam Workshop.  |
+|[upload](./command-:-upload)   |upload a new version of a mod to Steam Workshop.  |
+|[watch](./command-:-watch)     |automatically build all or specified mods from current directory on changes. |
 
 ### Parameters
 
