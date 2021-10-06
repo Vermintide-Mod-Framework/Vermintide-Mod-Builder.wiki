@@ -72,7 +72,7 @@ Then you have 3 ways of running VMB.
   - **How do I make VMB work with Proton?**
 
     1. Figure out Steam ID of the Proton version you have installed. You can use [https://steamdb.info/](https://steamdb.info). For example, [Proton 6.3]()'s Steam ID is `1580130`.
-    2. Open your config and put it inside `proton_id` value. If there's none, create one.
+    2. Open your config and put it alongside `proton_id` key. If there's none, create one.
 
   - **Why Steam Proton instead of Wine?**
 
@@ -84,6 +84,7 @@ Then you have 3 ways of running VMB.
 
 ## TODO
 
+  - [ ] Figure out templating status.
   - [ ] Make it work with VT2 workshop. Not sure if possible.
   - [ ] Make discovering Proton automatic. Hopefully, after Steam Deck release, Proton's SteamID stabilises.
   - [ ] Proton fallback folder for folks using GE / TKG editions.
